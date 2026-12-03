@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Happy 21st Birthday Bestie</title>
+
+    <link rel="stylesheet" href="birthday.css">
+</head>
+
+<body>
+    
+<!-- Princess welcome screen -->
+<div class="welcome-screen" id="welcomeScreen">
+
+    <div class="welcome-content">
+
+        <div class="welcome-crown">👑</div>
+
+        <p class="welcome-small">A SPECIAL DAY HAS ARRIVED</p>
+
+        <h1 id="welcomeTitle"></h1>
+
+        <div class="welcome-hearts">💕 ✨ 💗</div>
+
+        <p>
+            Today, a beautiful princess
+            celebrates 21 amazing years!
+        </p>
+
+        <button onclick="enterBirthday()">
+            ENTER MY BIRTHDAY WORLD 💖
+        </button>
+
+        <p class="welcome-footer">
+            A little surprise made with love
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- Floating birthday hearts -->
+<div class="floating-hearts">
+    <span>💕</span>
+    <span>💗</span>
+    <span>💖</span>
+    <span>♡</span>
+    <span>💞</span>
+    <span>✨</span>
+    <span>💗</span>
+    <span>💕</span>
+</div>
+
+    <main class="birthday-card">
+
+        <div class="hearts">♡ ♥ ♡ ♥ ♡</div>
+
+        <p class="date">11 DECEMBER 2026</p>
+
+        <div class="crown">👑</div>
+
+        <h1>Happy 21st Birthday</h1>
+
+        <h2>My Beautiful Bestie</h2>
+
+        <!-- BEST FRIEND'S PHOTO -->
+        <div class="photo-frame">
+            <img src="birthday.jpg" alt="My Beautiful Best Friend">
+        </div>
+        <div class="gallery">
+    <h2>Our Beautiful Memories 💗</h2>
+
+    <div class="gallery-container">
+        <img src="birthday.jpg" alt="Birthday Memory" onclick="showImage(this)">
+
+<img src="photo2.jpg" alt="Beautiful Memory" onclick="showImage(this)">
+
+<img src="photo3.jpg" alt="Special Memory" onclick="showImage(this)">
+
+<img src="photo4.jpg" alt="Best Memories" onclick="showImage(this)">
+  
+        
+
+        
+    </div>
+            <div class="slideshow">
+    <h2>Our Special Moments 💗</h2>
+
+    <img id="slideImage" src="birthday.jpg" alt="Birthday Slideshow">
+
+    <br><br>
+
+    <button onclick="previousSlide()">❮ Previous</button>
+
+    <button onclick="nextSlide()">Next ❯</button>
+</div>
+</div>
+
+        <div class="age">21</div>
+
+        <h2 class="chapter">A Princess Turns 21!</h2>
+
+        <div class="line"></div>
+
+        <!-- BIRTHDAY MESSAGE -->
+        <p class="message">
+            To my beautiful best friend,
+
+            Today is not just another birthday.
+            It is a celebration of your beautiful
+            life and the amazing person you are.
+
+            I am so grateful to have you in my life.
+            Thank you for the laughter, memories,
+            love and all the beautiful moments
+            we have shared.
+
+            As you turn 21, may life open doors
+            you never imagined. May your heart
+            always find happiness, your dreams
+            become reality and your smile never fade.
+
+            You deserve the whole world and
+            everything beautiful in it.
+
+            Happy 21st Birthday, my girl!
+            I love you always. ❤️
+        </p>
+        <div class="romantic-message">
+    <h2>A Message From My Heart 💕</h2>
+    <p id="typingMessage"></p>
+</div>
+                <!-- SPECIAL BIRTHDAY LETTER -->
+        <div class="birthday-letter">
+
+            <h2>💌 A Letter to My Beautiful Bestie</h2>
+
+            <button onclick="openLetter()">
+                Open My Letter 💗
+            </button>
+
+            <div id="letterMessage" class="letter-message">
+
+                <h3>My Dearest Concillia Mayera ❤️</h3>
+
+                <p>
+                    Happy 21st Birthday, my beautiful girl!
+                </p>
+
+                <p>
+                    I honestly don't know how to put into words
+                    how much you mean to me. You are one of those
+                    rare people who make life more beautiful
+                    just by being in it.
+                </p>
+
+                <p>
+                    Thank you for being there for me physically,
+                    mentally, emotionally and financially.
+                    You have supported me, listened to me,
+                    encouraged me and helped me even when
+                    things were not easy.
+                </p>
+
+                <p>
+                    I appreciate every sacrifice, every kind word,
+                    every laugh and every moment we have shared.
+                    Your friendship is a blessing I will forever
+                    be grateful for.
+                </p>
+
+                <p>
+                    As you turn 21, I pray that life gives you
+                    happiness, success, peace and love.
+                    May your dreams come true and may your
+                    smile never fade.
+                </p>
+
+                <h3>Happy 21st Birthday, Concillia! 👑</h3>
+
+                <p>Forever your bestie. ❤️</p>
+
+            </div>
+        </div>
+
+        <div class="line"></div>
+
+        <!-- COUNTDOWN -->
+        <h2>Countdown to Your Special Day 💗</h2>
+
+        <div id="countdown" class="countdown">
+            Loading countdown...
+        </div>
+
+        <!-- MUSIC -->
+        <audio id="birthdayMusic" loop>
+            <source src="birthdaysong.mp3" type="audio/mpeg">
+        </audio>
+
+        <button onclick="toggleMusic()">
+            🎵 Play / Pause Music
+        </button>
+
+        <!-- SURPRISE MESSAGE -->
+       
+
+<div class="surprise">
+
+    <h2>A Special Gift For You 💗</h2>
+
+    <p>Someone special has a message for you!</p>
+
+    <button onclick="openGift()">
+        🎁 Open Your Birthday Gift
+    </button>
+   
+
+        <div class="gift-icon">🎉💝🎉</div>
+
+        <h2>Surprise, Princess!</h2>
+
+        <p>
+            Happy 21st Birthday, my beautiful bestie!
+
+            May your new chapter be filled with
+            endless blessings, beautiful opportunities,
+            genuine love and unforgettable memories.
+
+            Never stop smiling, dreaming and shining.
+
+            You are special, you are loved,
+            and you deserve the very best!
+
+            Forever your bestie. ❤️
+        </p>
+
+        <div class="gift-hearts">💕 💗 💕</div>
+
+    </div>
+
+</div>
+
+            <h2>A Little Surprise For You</h2>
+
+<p>💌</p>
+
+<button onclick="openSurprise()">
+    Open Your Surprise 🎁
+</button>
+
+<div id="surpriseMessage" class="surprise-message">
+    <p>
+        You are more than a best friend. You are a blessing
+        in my life. No matter where life takes us, you will
+        always have a special place in my heart. Keep shining,
+        beautiful princess. Your best days are still ahead!
+        I love you forever! ❤️
+    </p>
+</div>
+        </div>
+
+        <div class="line"></div>
+
+        <h2 class="wish">
+            Here's to your beautiful Chapter 21!
+        </h2>
+
+        <div class="cake">🎂 💗 🎀</div>
+
+        <p class="footer">
+            Forever grateful for you.<br>
+            With love, Your Bestie ❤️
+        </p>
+
+        <p class="bottom">11 • 12 • 2026</p>
+
+    </main>
+
+
+    
+
+    <!-- JAVASCRIPT FILE -->
+    <script src="birthday.js"></script>
+
+</body>
+</html>
